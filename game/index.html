@@ -1,0 +1,24 @@
+<!doctype html>
+<!-- Offline entry point. The fixed board scales as one unit, including pointer coordinates. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Solstice Duel</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main id="stage">
+  <div id="world"></div>
+  <div id="screen"></div>
+  <nav>
+    <button id="help" title="Rules (H)" aria-label="Rules">?</button>
+    <button id="sound" title="Sound (M)" aria-label="Mute"></button>
+  </nav>
+  <div id="modal" hidden></div>
+  <canvas width="1280" height="800" aria-hidden="true"></canvas>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
